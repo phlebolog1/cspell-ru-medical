@@ -1,0 +1,6 @@
+.git/**
+.gitignore
+*.vsix
+*.tmp
+update.sh
+node_modules/

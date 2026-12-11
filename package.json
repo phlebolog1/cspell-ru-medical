@@ -1,0 +1,26 @@
+{
+  "name": "cspell-ru-medical",
+  "displayName": "Флебологический словарь медицинских терминов",
+  "description": "Флебологический словарь русских медицинских терминов для расширения Code Spell Checker",
+  "version": "1.0.7",
+  "publisher": "phlebolog1",
+  "icon": "icon.png",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/phlebolog1/cspell-ru-medical.git"
+  },
+  "engines": {
+    "vscode": "^1.75.0"
+  },
+  "categories": [
+    "Other"
+  ],
+  "activationEvents": [
+    "onStartupFinished"
+  ],
+  "extensionDependencies": [
+    "streetsidesoftware.code-spell-checker"
+  ],
+  "main": "./extension.js"
+}

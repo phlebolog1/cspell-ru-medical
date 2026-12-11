@@ -1,0 +1,16 @@
+{
+  "id": "ru-medical",
+  "name": "Russian Medical Terms",
+  "description": "Флебологический словарь русских медицинских терминов для Code Spell Checker",
+  "readonly": true,
+  "dictionaryDefinitions": [
+    {
+      "name": "ru-medical",
+      "path": "./dict/ru-medical.txt",
+      "description": "Phlebological Russian Medical Dictionary"
+    }
+  ],
+  "dictionaries": [
+    "ru-medical"
+  ]
+}
