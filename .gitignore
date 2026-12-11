@@ -1,0 +1,5 @@
+*.vsix
+*.tmp
+node_modules/
+instrukcia.txt
+update.sh
