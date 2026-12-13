@@ -14,3 +14,5 @@
 * Здесь собраны не только флебологические термины, но и просто медицинские.
 * В релизах версия *.vsix соответствует *.txt в папке /dic
 * В релизах версия .oxt словаря для LibreOffice
+
+[Github link - Phlebological Russian Medical Terms for Code Spell Checker](https://github.com/phlebolog1/cspell-ru-medical)
