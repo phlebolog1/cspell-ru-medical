@@ -4,7 +4,8 @@
 Создан флебологом Паршутиным Ю.В из города Обнинска
 
 ООО "Клиника №1 ПЛЮС" сети медицинских центров АСТРО г. Обнинск
-(astro-phleb.jpeg)
+<img width="1726" height="544" alt="astro-phleb" src="https://github.com/user-attachments/assets/2a9dc448-2de1-4577-8038-de12d37cb07e" />
+
 
 ## Что делает плагин
 
