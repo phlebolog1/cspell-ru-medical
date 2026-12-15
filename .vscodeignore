@@ -3,4 +3,5 @@
 *.vsix
 *.tmp
 update.sh
+dict-upd
 node_modules/
