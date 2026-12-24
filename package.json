@@ -2,7 +2,7 @@
   "name": "cspell-ru-medical",
   "displayName": "Флебологический словарь медицинских терминов",
   "description": "Флебологический словарь русских медицинских терминов для расширения Code Spell Checker",
-  "version": "1.0.30",
+  "version": "1.0.33",
   "publisher": "phlebolog1",
   "icon": "icon.png",
   "license": "MIT",
